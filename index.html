@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f0">
+  <meta name="description" content="히라가나와 가타카나 기본 92자를 카드, 발음, 퀴즈로 익혀요.">
+  <title>가나 포켓 · 히라가나와 가타카나</title>
+  <link rel="icon" href="./favicon.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문으로 건너뛰기</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <button class="wordmark" type="button" data-action="home" aria-label="가나 포켓 홈">
+        <span class="brand-icon kana" lang="ja" aria-hidden="true">あ</span>
+        <span>가나 포켓</span>
+      </button>
+      <button class="review-nav" type="button" data-action="review">
+        <span class="review-symbol" aria-hidden="true">↺</span>
+        <span>오답 복습</span>
+        <span id="review-count" class="review-count" aria-label="복습할 문자 수">0</span>
+      </button>
+    </div>
+  </header>
+  <main id="main" tabindex="-1" class="site-main">
+    <noscript>학습 기능을 사용하려면 브라우저에서 자바스크립트를 켜 주세요.</noscript>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>학습 기록은 이 브라우저에 저장돼요.</span>
+      <details class="credits">
+        <summary>음성 출처</summary>
+        <p>Open JTalk 합성 음성 · HTS Voice “Mei” © Nagoya Institute of Technology (MMDAgent Project Team), <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></p>
+      </details>
+    </div>
+  </footer>
+  <div id="notice" class="notice" role="status" hidden></div>
+</body>
+</html>
